@@ -2,20 +2,20 @@ English · [简体中文](README.zh-CN.md) · [한국어](README.ko.md)
 
 # Tokenearly Signal SDK
 
-Python and TypeScript clients for the **Tokenearly Signal API**, the HTTP endpoint through which any data provider pushes crypto signals (new listings, on-chain movements, whale alerts, model outputs) into Tokenearly. Tokenearly reviews the source, matches every event against subscribers and delivers it over Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu and Webhook in Chinese, English and Korean. For signal providers, quant teams and bot builders who want distribution without writing notification code.
+Python and TypeScript clients for the **Tokenearly Signal API**, the HTTP endpoint through which any data provider pushes crypto signals (new listings, on-chain movements, whale alerts, model outputs) into Tokenearly. Tokenearly reviews the source, matches every event against subscribers and delivers it over Telegram, Bark, PushDeer, WeCom, DingTalk and Feishu in Chinese, English and Korean, and through the Developer API to subscribers' own programs. For signal providers, quant teams and bot builders who want distribution without writing notification code.
 
 Last updated: 2026-12-12 · API reference: [docs/api.md](docs/api.md) (English) · [docs/api.zh.md](docs/api.zh.md) (中文)
 
-**中文** — Tokenearly 信号接入 SDK：把你的信号（上币、链上异动、模型输出）POST 到 Tokenearly，审核、订阅匹配和 7 个渠道的三语推送全部由 Tokenearly 完成。提供 Python（`tokenearly-signal`）与 TypeScript（`@tokenearly/signal`）客户端，也可以用任何语言直接发 HTTP 请求。接口说明见 [docs/api.zh.md](docs/api.zh.md)。
+**中文** — Tokenearly 信号接入 SDK：把你的信号（上币、链上异动、模型输出）POST 到 Tokenearly，审核、订阅匹配、6 个推送渠道与开发者 API 的三语分发全部由 Tokenearly 完成。提供 Python（`tokenearly-signal`）与 TypeScript（`@tokenearly/signal`）客户端，也可以用任何语言直接发 HTTP 请求。接口说明见 [docs/api.zh.md](docs/api.zh.md)。
 
-**한국어** — Tokenearly 시그널 SDK: 시그널을 HTTP POST 한 번으로 보내면 Tokenearly가 심사, 구독 매칭, 7개 채널(Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu, Webhook) 3개 언어 알림을 처리합니다. Python(`tokenearly-signal`)과 TypeScript(`@tokenearly/signal`) 클라이언트를 제공하며, 어떤 언어로든 직접 HTTP 요청을 보낼 수도 있습니다.
+**한국어** — Tokenearly 시그널 SDK: 시그널을 HTTP POST 한 번으로 보내면 Tokenearly가 심사, 구독 매칭, 6개 채널(Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu)과 개발자 API를 통한 3개 언어 알림을 처리합니다. Python(`tokenearly-signal`)과 TypeScript(`@tokenearly/signal`) 클라이언트를 제공하며, 어떤 언어로든 직접 HTTP 요청을 보낼 수도 있습니다.
 
 ## How it works
 
 ```
 your data source ──► SignalClient.send(event) ──► POST /receive_signal ──► Tokenearly review + matching
                                                                                   │
-                                              Telegram · Bark · PushDeer · WeCom · DingTalk · Feishu · Webhook
+                                              Telegram · Bark · PushDeer · WeCom · DingTalk · Feishu · Developer API
                                                               (zh / en / ko, per subscriber)
 ```
 
@@ -131,8 +131,8 @@ Everything Tokenearly publishes, so you can pick the entry point that fits:
 - Website: [Tokenearly](https://tokenearly.com) — real-time alerts for crypto exchange token listings, announcements, news and X activity; see the [listings timeline](https://tokenearly.com/listings) and the [public listings feed](https://tokenearly.com/api/public/listings.json) (JSON, no key).
 - Python package: [tokenearly on PyPI](https://pypi.org/project/tokenearly/) ([source](https://github.com/tokenearly/tokenearly-python)) — `pip install tokenearly`; command line and Python client for the public listings feed.
 - Node.js package: [tokenearly on npm](https://www.npmjs.com/package/tokenearly) ([source](https://github.com/tokenearly/tokenearly-js)) — `npm install tokenearly`; command line and Node.js client, zero dependencies.
-- n8n template: [Send new token listing alerts from 10 crypto exchanges to Telegram, Discord and Google Sheets](https://n8n.io/workflows/19448-send-new-token-listing-alerts-from-10-crypto-exchanges-to-telegram-discord-and-google-sheets/) ([source](https://github.com/tokenearly/n8n-templates)) — import-ready workflow, no code.
-- Webhook receivers: [webhook-examples](https://github.com/tokenearly/webhook-examples) — the Tokenearly webhook payload schema and receivers for FastAPI, Express and Cloudflare Workers.
+- n8n template: [Send new token listing alerts from 10+ crypto exchanges to Telegram, Discord and Sheets](https://n8n.io/workflows/19448-send-new-token-listing-alerts-from-10-crypto-exchanges-to-telegram-discord-and-sheets/) ([source](https://github.com/tokenearly/n8n-templates)) — import-ready workflow, no code.
+- Stream forwarders: [stream-examples](https://github.com/tokenearly/stream-examples) — Python and Node.js programs that read the Developer API real-time stream and forward alerts to Discord, Slack, Feishu and DingTalk.
 - Curated list: [awesome-crypto-listing-alerts](https://github.com/tokenearly/awesome-crypto-listing-alerts) — exchange announcement pages, listing alert tools, open-source bots and research on the listing effect.
 - GitHub organization: [github.com/tokenearly](https://github.com/tokenearly) — all repositories (organization profile: [.github](https://github.com/tokenearly/.github)).
 - Telegram: official channel [@tokenearly_channel](https://t.me/tokenearly_channel), official bot [@tokenearly_bot](https://t.me/tokenearly_bot).

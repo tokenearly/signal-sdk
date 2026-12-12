@@ -3,7 +3,8 @@
  *
  * One event = one HTTP POST to https://api.tokenearly.com/receive_signal with the
  * `X-Signal-Token` header. Tokenearly stores the event, matches subscribers and delivers it
- * over Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu and Webhook in Chinese, English and Korean.
+ * over Telegram, Bark, PushDeer, WeCom, DingTalk and Feishu in Chinese, English and Korean,
+ * and through the Developer API to subscribers' own programs.
  *
  * Zero runtime dependencies: uses the global `fetch` (Node 18+, browsers, Deno, Bun, workers).
  */

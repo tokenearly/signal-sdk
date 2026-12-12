@@ -1,7 +1,7 @@
 {
   "name": "@tokenearly/signal",
   "version": "0.1.0",
-  "description": "TypeScript/JavaScript client for the Tokenearly Signal API: push crypto signals that Tokenearly delivers to subscribers on Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu and Webhook. Zero dependencies (fetch).",
+  "description": "TypeScript/JavaScript client for the Tokenearly Signal API: push crypto signals that Tokenearly delivers to subscribers on Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu and the Developer API. Zero dependencies (fetch).",
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

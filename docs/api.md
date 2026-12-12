@@ -2,7 +2,7 @@
 
 Last updated: 2026-12-12 · 中文版: [api.zh.md](api.zh.md)
 
-The Tokenearly Signal API is an HTTP endpoint that external data providers use to push events ("signals") into Tokenearly. One event is one `POST` request. Tokenearly stores the event, matches it against subscribers' settings and delivers it over Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu and Webhook in each subscriber's language (Chinese, English or Korean). No SDK is required; the clients in this repository are thin wrappers around the request described here.
+The Tokenearly Signal API is an HTTP endpoint that external data providers use to push events ("signals") into Tokenearly. One event is one `POST` request. Tokenearly stores the event, matches it against subscribers' settings and delivers it over Telegram, Bark, PushDeer, WeCom, DingTalk and Feishu in each subscriber's language (Chinese, English or Korean), and through the Developer API to subscribers' own programs. No SDK is required; the clients in this repository are thin wrappers around the request described here.
 
 ## 1. Endpoint and authentication
 

@@ -2,7 +2,7 @@
 
 更新日期：2026-09-07 · English: [api.md](api.md)
 
-Tokenearly 信号接入接口是一个 HTTP 端点：外部信号提供方把事件按下面的格式 POST 给 Tokenearly，其余的审核、订阅匹配、多渠道推送全部由 Tokenearly 处理，推送渠道包括 Telegram、Bark、PushDeer、企业微信、钉钉、飞书和 Webhook，用户按自己的界面语言（中文 / 英文 / 韩文）收到对应版本。一个事件 = 一次 HTTP 请求，任何语言都可以，不依赖 SDK；本仓库的 Python / TypeScript 客户端只是对这个请求的封装。
+Tokenearly 信号接入接口是一个 HTTP 端点：外部信号提供方把事件按下面的格式 POST 给 Tokenearly，其余的审核、订阅匹配、多渠道推送全部由 Tokenearly 处理，推送渠道包括 Telegram、Bark、PushDeer、企业微信、钉钉、飞书，订阅者也可以通过开发者 API 在自己的程序里接收，用户按自己的界面语言（中文 / 英文 / 韩文）收到对应版本。一个事件 = 一次 HTTP 请求，任何语言都可以，不依赖 SDK；本仓库的 Python / TypeScript 客户端只是对这个请求的封装。
 
 ## 1. 端点与鉴权
 

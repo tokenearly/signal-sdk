@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "tokenearly-signal"
 version = "0.1.0"
-description = "Python SDK for the Tokenearly Signal API: push crypto signals that Tokenearly delivers to subscribers on Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu and Webhook."
+description = "Python SDK for the Tokenearly Signal API: push crypto signals that Tokenearly delivers to subscribers on Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu and the Developer API."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }

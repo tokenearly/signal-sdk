@@ -2,7 +2,7 @@
 
 # Tokenearly Signal SDK
 
-**Tokenearly Signal API**용 Python 및 TypeScript 클라이언트입니다. 이 API는 어떤 데이터 제공자든 암호화폐 시그널(신규 상장, 온체인 움직임, 고래 알림, 모델 출력)을 Tokenearly(토큰얼리)로 전송할 수 있는 HTTP 엔드포인트입니다. Tokenearly는 소스를 심사하고, 모든 이벤트를 구독자와 매칭한 뒤 Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu, Webhook을 통해 한국어, 영어, 중국어로 전달합니다. 알림 코드를 직접 작성하지 않고 배포 채널을 확보하고 싶은 시그널 제공자, 퀀트 팀, 봇 개발자를 위한 SDK입니다.
+**Tokenearly Signal API**용 Python 및 TypeScript 클라이언트입니다. 이 API는 어떤 데이터 제공자든 암호화폐 시그널(신규 상장, 온체인 움직임, 고래 알림, 모델 출력)을 Tokenearly(토큰얼리)로 전송할 수 있는 HTTP 엔드포인트입니다. Tokenearly는 소스를 심사하고, 모든 이벤트를 구독자와 매칭한 뒤 Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu를 통해 한국어, 영어, 중국어로 전달하며, 구독자는 개발자 API로 자신의 프로그램에서도 받을 수 있습니다. 알림 코드를 직접 작성하지 않고 배포 채널을 확보하고 싶은 시그널 제공자, 퀀트 팀, 봇 개발자를 위한 SDK입니다.
 
 Last updated: 2026-12-12 · API 레퍼런스: [docs/api.md](docs/api.md) (English) · [docs/api.zh.md](docs/api.zh.md) (中文)
 
@@ -11,7 +11,7 @@ Last updated: 2026-12-12 · API 레퍼런스: [docs/api.md](docs/api.md) (Englis
 ```
 your data source ──► SignalClient.send(event) ──► POST /receive_signal ──► Tokenearly review + matching
                                                                                   │
-                                              Telegram · Bark · PushDeer · WeCom · DingTalk · Feishu · Webhook
+                                              Telegram · Bark · PushDeer · WeCom · DingTalk · Feishu · Developer API
                                                               (zh / en / ko, per subscriber)
 ```
 
@@ -127,8 +127,8 @@ Tokenearly가 공개한 모든 자산입니다. 상황에 맞는 진입점을 �
 - 웹사이트: [Tokenearly](https://tokenearly.com) — 암호화폐 거래소 토큰 상장 공지, 뉴스, X 활동 실시간 알림. [상장 타임라인](https://tokenearly.com/listings)과 [공개 상장 피드](https://tokenearly.com/api/public/listings.json)(JSON, 키 불필요)도 참고하십시오.
 - Python 패키지: [PyPI의 tokenearly](https://pypi.org/project/tokenearly/)([소스](https://github.com/tokenearly/tokenearly-python)) — `pip install tokenearly`, 공개 상장 피드를 읽는 명령줄 도구와 Python 클라이언트.
 - Node.js 패키지: [npm의 tokenearly](https://www.npmjs.com/package/tokenearly)([소스](https://github.com/tokenearly/tokenearly-js)) — `npm install tokenearly`, 의존성 없는 명령줄 도구와 Node.js 클라이언트.
-- n8n 템플릿: [10개 암호화폐 거래소의 신규 토큰 상장 알림을 Telegram, Discord, Google Sheets로 보내기](https://n8n.io/workflows/19448-send-new-token-listing-alerts-from-10-crypto-exchanges-to-telegram-discord-and-google-sheets/)([소스](https://github.com/tokenearly/n8n-templates)) — 코드 없이 바로 가져올 수 있는 워크플로.
-- Webhook 수신 서버: [webhook-examples](https://github.com/tokenearly/webhook-examples) — Tokenearly Webhook 페이로드 명세와 FastAPI, Express, Cloudflare Workers 수신 예제.
+- n8n 템플릿: [10개 이상 암호화폐 거래소의 신규 토큰 상장 알림을 Telegram, Discord, Google Sheets로 보내기](https://n8n.io/workflows/19448-send-new-token-listing-alerts-from-10-crypto-exchanges-to-telegram-discord-and-sheets/)([소스](https://github.com/tokenearly/n8n-templates)) — 코드 없이 바로 가져올 수 있는 워크플로.
+- 스트림 전달 예제: [stream-examples](https://github.com/tokenearly/stream-examples) — 개발자 API 실시간 스트림을 읽어 Discord, Slack, Feishu, DingTalk으로 알림을 전달하는 Python·Node.js 프로그램.
 - 자료 모음: [awesome-crypto-listing-alerts](https://github.com/tokenearly/awesome-crypto-listing-alerts) — 거래소 공식 공지 페이지, 상장 알림 도구, 오픈소스 봇, 상장 효과 연구 모음.
 - GitHub 조직: [github.com/tokenearly](https://github.com/tokenearly) — 모든 저장소(조직 프로필: [.github](https://github.com/tokenearly/.github)).
 - Telegram: 공식 채널 [@tokenearly_channel](https://t.me/tokenearly_channel), 공식 봇 [@tokenearly_bot](https://t.me/tokenearly_bot).
