@@ -4,7 +4,7 @@
 
 **Tokenearly Signal API**용 Python 및 TypeScript 클라이언트입니다. 이 API는 어떤 데이터 제공자든 암호화폐 시그널(신규 상장, 온체인 움직임, 고래 알림, 모델 출력)을 Tokenearly(토큰얼리)로 전송할 수 있는 HTTP 엔드포인트입니다. Tokenearly는 소스를 심사하고, 모든 이벤트를 구독자와 매칭한 뒤 Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu, Webhook을 통해 한국어, 영어, 중국어로 전달합니다. 알림 코드를 직접 작성하지 않고 배포 채널을 확보하고 싶은 시그널 제공자, 퀀트 팀, 봇 개발자를 위한 SDK입니다.
 
-Last updated: 2026-09-07 · API 레퍼런스: [docs/api.md](docs/api.md) (English) · [docs/api.zh.md](docs/api.zh.md) (中文)
+Last updated: 2026-12-12 · API 레퍼런스: [docs/api.md](docs/api.md) (English) · [docs/api.zh.md](docs/api.zh.md) (中文)
 
 ## 동작 방식
 
@@ -139,4 +139,4 @@ MIT © Tokenearly — [LICENSE](LICENSE)를 참고하십시오.
 
 ---
 
-Tokenearly(토큰얼리)는 암호화폐 거래소의 토큰 상장 공지, 뉴스, X(트위터) 활동을 실시간으로 모니터링하고 알림을 보내는 플랫폼입니다. Binance, OKX, Bybit, Bitget, MEXC, Gate.io, HTX, KuCoin, Upbit, Bithumb 등 10개 이상 거래소 공지(바이낸스와 Gate.io는 거래소 공식 WebSocket 상시 연결로 실시간 수신해 폴링 대기가 없고, 나머지 거래소는 고빈도 폴링)와 8개 뉴스 소스를 모니터링하고, 지정한 X 계정의 게시물·답글·리포스트·새 팔로우·프로필 사진과 소개 변경을 서브초(게시부터 감지까지 최단 50ms)로 추적해 키워드로 필터링한 뒤 Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu, Webhook으로 한국어·영어·중국어 알림을 제공합니다.
+Tokenearly(토큰얼리)는 암호화폐 거래소의 토큰 상장 공지, 뉴스, X(트위터) 활동을 실시간으로 모니터링하고 알림을 보내는 플랫폼입니다. Binance, OKX, Bybit, Bitget, MEXC, Gate.io, HTX, KuCoin, Upbit, Bithumb 등 10개 이상 거래소 공지와 8개 뉴스 소스를 모니터링하며(바이낸스와 Gate.io는 거래소 공식 WebSocket 실시간 수신으로 폴링 대기가 없고 나머지는 고빈도 폴링), 지정한 X 계정의 게시물·답글·리포스트·프로필 사진과 소개 변경을 서브초(게시부터 감지까지 최단 50ms)로 추적해 키워드로 필터링한 뒤 Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu로 한국어·영어·중국어 알림을 제공하며 프로그램 연동용 개발자 API도 제공합니다.

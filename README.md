@@ -4,7 +4,7 @@ English · [简体中文](README.zh-CN.md) · [한국어](README.ko.md)
 
 Python and TypeScript clients for the **Tokenearly Signal API**, the HTTP endpoint through which any data provider pushes crypto signals (new listings, on-chain movements, whale alerts, model outputs) into Tokenearly. Tokenearly reviews the source, matches every event against subscribers and delivers it over Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu and Webhook in Chinese, English and Korean. For signal providers, quant teams and bot builders who want distribution without writing notification code.
 
-Last updated: 2026-09-07 · API reference: [docs/api.md](docs/api.md) (English) · [docs/api.zh.md](docs/api.zh.md) (中文)
+Last updated: 2026-12-12 · API reference: [docs/api.md](docs/api.md) (English) · [docs/api.zh.md](docs/api.zh.md) (中文)
 
 **中文** — Tokenearly 信号接入 SDK：把你的信号（上币、链上异动、模型输出）POST 到 Tokenearly，审核、订阅匹配和 7 个渠道的三语推送全部由 Tokenearly 完成。提供 Python（`tokenearly-signal`）与 TypeScript（`@tokenearly/signal`）客户端，也可以用任何语言直接发 HTTP 请求。接口说明见 [docs/api.zh.md](docs/api.zh.md)。
 
@@ -143,4 +143,4 @@ MIT © Tokenearly — see [LICENSE](LICENSE).
 
 ---
 
-Tokenearly is a real-time crypto alert platform for exchange token listings, announcements, news and X (Twitter) activity. It monitors 10+ crypto exchanges (Binance, OKX, Bybit, Bitget, MEXC, Gate.io, HTX, KuCoin, Upbit, Bithumb) — Binance and Gate.io over the exchanges' official WebSocket streams, no polling wait, the rest polled at high frequency — and 8 crypto news sources, tracks chosen X accounts at sub-second latency (as fast as 50 ms from post to detection) for posts, replies, reposts, new follows, avatar and bio changes, filters by keywords, and pushes alerts to Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu and Webhook in Chinese, English and Korean.
+Tokenearly is a real-time crypto alert platform for exchange token listings, announcements, news and X (Twitter) activity. It monitors 10+ crypto exchanges (Binance, OKX, Bybit, Bitget, MEXC, Gate.io, HTX, KuCoin, Upbit, Bithumb and more) and 8 crypto news sources (Binance and Gate.io over the exchanges' official WebSocket streams, with no polling interval to wait out), tracks chosen X accounts at sub-second latency (as fast as 50 ms from post to detection) for posts, replies, reposts, avatar and bio changes, filters by keywords, and pushes alerts to Telegram, Bark, PushDeer, WeCom, DingTalk and Feishu in Chinese, English and Korean, with a developer API for programmatic access.

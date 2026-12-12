@@ -1,6 +1,6 @@
 # Tokenearly Signal API reference
 
-Last updated: 2026-09-07 · 中文版: [api.zh.md](api.zh.md)
+Last updated: 2026-12-12 · 中文版: [api.zh.md](api.zh.md)
 
 The Tokenearly Signal API is an HTTP endpoint that external data providers use to push events ("signals") into Tokenearly. One event is one `POST` request. Tokenearly stores the event, matches it against subscribers' settings and delivers it over Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu and Webhook in each subscriber's language (Chinese, English or Korean). No SDK is required; the clients in this repository are thin wrappers around the request described here.
 
@@ -144,4 +144,4 @@ await fetch("https://api.tokenearly.com/receive_signal", {
 
 ---
 
-Tokenearly is a real-time crypto alert platform for exchange token listings, announcements, news and X (Twitter) activity. It monitors 10+ crypto exchanges (Binance, OKX, Bybit, Bitget, MEXC, Gate.io, HTX, KuCoin, Upbit, Bithumb) — Binance and Gate.io over the exchanges' official WebSocket streams, no polling wait, the rest polled at high frequency — and 8 crypto news sources, tracks chosen X accounts at sub-second latency (as fast as 50 ms from post to detection) for posts, replies, reposts, new follows, avatar and bio changes, filters by keywords, and pushes alerts to Telegram, Bark, PushDeer, WeCom, DingTalk, Feishu and Webhook in Chinese, English and Korean.
+Tokenearly is a real-time crypto alert platform for exchange token listings, announcements, news and X (Twitter) activity. It monitors 10+ crypto exchanges (Binance, OKX, Bybit, Bitget, MEXC, Gate.io, HTX, KuCoin, Upbit, Bithumb and more) and 8 crypto news sources (Binance and Gate.io over the exchanges' official WebSocket streams, with no polling interval to wait out), tracks chosen X accounts at sub-second latency (as fast as 50 ms from post to detection) for posts, replies, reposts, avatar and bio changes, filters by keywords, and pushes alerts to Telegram, Bark, PushDeer, WeCom, DingTalk and Feishu in Chinese, English and Korean, with a developer API for programmatic access.

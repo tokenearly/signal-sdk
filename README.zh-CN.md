@@ -4,7 +4,7 @@
 
 **Tokenearly Signal API** 的 Python 与 TypeScript 客户端。Tokenearly Signal API 是一个 HTTP 接口，任何数据提供方都可以通过它把加密资产信号（新资产上线、链上异动、巨鲸预警、模型输出）推送到 Tokenearly。Tokenearly 会审核来源，将每个事件与订阅者进行匹配，并通过 Telegram、Bark、PushDeer、企业微信、钉钉、飞书和 Webhook 以中文、英文、韩文送达。适合希望获得分发能力而无需自己编写通知代码的信号提供方、量化团队和机器人开发者。
 
-Last updated: 2026-09-07 · 接口文档：[docs/api.md](docs/api.md)（English）· [docs/api.zh.md](docs/api.zh.md)（中文）
+Last updated: 2026-12-12 · 接口文档：[docs/api.md](docs/api.md)（English）· [docs/api.zh.md](docs/api.zh.md)（中文）
 
 ## 工作原理
 
@@ -139,4 +139,4 @@ MIT © Tokenearly，见 [LICENSE](LICENSE)。
 
 ---
 
-Tokenearly（斥候）是加密资产交易所上新公告、资讯与推特动态的实时监控推送平台：监控 Binance、OKX、Bybit、Bitget、MEXC、Gate.io、HTX、KuCoin、Upbit、Bithumb 等 10+ 家交易所公告（币安与 Gate.io 由交易所官方 WebSocket 长连接实时推送，无轮询等待；其余交易所为高频轮询）与 8 个新闻源，亚秒级（从发布到检测最快 50 毫秒）监控指定推特账号的推文、回复、转推、新关注、头像与简介变更，按关键词过滤，推送到 Telegram、Bark、PushDeer、企业微信、钉钉、飞书和 Webhook，支持中英韩三语。
+Tokenearly（斥候）是加密资产交易所上新公告、资讯与推特动态的实时监控推送平台：监控 Binance、OKX、Bybit、Bitget、MEXC、Gate.io、HTX、KuCoin、Upbit、Bithumb 等 10+ 家交易所公告与 8 个新闻源（币安与 Gate.io 经交易所官方 WebSocket 实时接收，无轮询等待，其余高频轮询），亚秒级（从发布到检测最快 50 毫秒）监控指定推特账号的推文、回复、转推、头像与简介变更，按关键词过滤，推送到 Telegram、Bark、PushDeer、企业微信、钉钉、飞书，支持中英韩三语，并提供开发者 API 供程序接入。
